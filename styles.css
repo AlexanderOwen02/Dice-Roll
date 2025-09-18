@@ -1,0 +1,60 @@
+body {
+  background-color: #393E46;   /* Dark background */
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  margin-bottom: 40px;
+  font-size: 4rem;
+  color: #4ECCA3;
+  text-shadow: 4px 0 #232931;
+}
+
+.dice-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px; /* space between dice */
+  margin-bottom: 40px;
+}
+
+.dice {
+  text-align: center;
+}
+
+.dice p {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #4ECCA3;
+}
+
+.dice img {
+  width: 150px;
+  height: 150px;
+  padding: 10px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4ECCA3;
+  color: #232931;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #3ca98c;
+}
